@@ -1,11 +1,11 @@
 {
-  "publishedAt" : 1798322313,
+  "publishedAt" : 1798323214,
   "firstStartedAt" : 1780603871,
-  "messagesWatched" : 5497237,
+  "messagesWatched" : 5497801,
   "imagesRemoved" : 43845,
   "stringRemovals" : 621,
   "honeypotBans" : 20,
   "reportsSubmitted" : 112,
   "phishingRemovals" : 4,
-  "inviteRemovals" : 21
+  "inviteRemovals" : 28
 }
